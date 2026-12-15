@@ -81,4 +81,6 @@ You can replace these PNG files with your own transparent or semi-transparent ic
 * Commercial or monetized use requires explicit written permission from **FallFall** via X: [@ArcanaChandra](https://x.com/ArcanaChandra).
 * Inclusion in any icon pack, theme pack, bundle, or distribution must credit the author and link back to this repository: `https://github.com/FallFall1010/simple-capslock-numlock-indicator`.
 
-## Screenshot
+## Note:
+* Blue lock is Capslock
+* Red lock is Numlock
