@@ -1,0 +1,13 @@
+{
+  "name": "Lock Keys Custom Indicator",
+  "description": "Lightweight X11 Caps Lock and Num Lock top bar indicator with custom PNG icons",
+  "uuid": "lock-indicator@fallfall",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49"
+  ],
+  "url": "https://github.com/FallFall1010/gnome-lock-indicator"
+}
