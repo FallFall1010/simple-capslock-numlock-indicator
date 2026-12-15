@@ -1,6 +1,3 @@
-Berikut versi lengkap `README.md` dalam bahasa Inggris untuk repositori `[https://github.com/FallFall1010/simple-capslock-numlock-indicator](https://github.com/FallFall1010/simple-capslock-numlock-indicator)`, disesuaikan dengan ikon biru muda (**Caps Lock**), merah (**Num Lock**), cara instalasi, kustomisasi, serta aturan lisensi kode & *artwork*-mu:
-
-```markdown
 # Simple Caps Lock & Num Lock Indicator (GNOME Shell X11)
 
 A lightweight GNOME Shell extension for **X11** sessions that displays separate top-bar indicators when **Caps Lock** (light blue padlock icon) or **Num Lock** (red padlock icon) is active[cite: 2, 3].
